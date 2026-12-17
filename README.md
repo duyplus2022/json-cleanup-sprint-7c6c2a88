@@ -1,8 +1,8 @@
 # JSON Cleanup Sprint (`u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88`)
 
-[![Make.fun Competition](https://img.shields.io/badge/make.fun-u--kiencx--json--cleanup--sprint--one--program--perfect--7c6c2a88-blue)](https://make.fun/competitions/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88)
-[![Runtime](https://img.shields.io/badge/runtime-Node.js%2022-339933)](https://nodejs.org/)
-[![License: MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](LICENSE)
+[![Competition](https://make.fun/badge/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88.svg)](https://make.fun/c/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88)
+[![Rank](https://make.fun/badge/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88/duyplus2022/json-cleanup-sprint-7c6c2a88/rank.svg)](https://make.fun/c/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88)
+[![Reward](https://make.fun/badge/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88/duyplus2022/json-cleanup-sprint-7c6c2a88/reward.svg)](https://make.fun/c/u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88)
 
 Solution repository (`duyplus2022/json-cleanup-sprint-7c6c2a88`) for the Make.fun **JSON Cleanup Sprint: One Program, Perfect Output** competition (`program/v1` harness).
 
